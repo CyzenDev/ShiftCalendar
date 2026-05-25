@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- For dark theme -->
+    <color name="statusBarColor">#101010</color>
+    <color name="textColor">#D4D4D4</color>
+    <color name="titleTextColor">#D4D4D4</color>
+    <color name="subtitleTextColor">#BEBEBE</color>
+    <color name="content_background">#1A1A1A</color>
+    <color name="card_background">#242424</color>
+    <!-- Custom switch -->
+    <color name="switch_track_off">#505050</color>
+    <color name="switch_track_off_stroke">#646464</color>
+
+    <!-- Calendar -->
+    <color name="selected_theme_color">#7F7F7F7F</color>
+    <color name="current_month_weekend_text_color">#9B9B9B</color>
+    <color name="other_month_text_color">#898989</color>
+    <!-- 400 -->
+    <color name="group_a">#29B6F6</color>
+    <color name="group_b">#FFA726</color>
+    <color name="group_c">#66BB6A</color>
+    <color name="group_d">#FF7043</color>
+
+
+    <color name="invert">#FFF</color>
+
+
+    <color name="list_divider">#2FBDBDBD</color>
+    <color name="list_item_tint">#333</color>
+
+</resources>

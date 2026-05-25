@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">倒班日历</string>
+
+    <!-- Main -->
+    <string name="more">更多</string>
+    <string name="exit">退出</string>
+    <string name="ok">确定</string>
+    <string name="statistics">统计信息</string>
+    <string name="loading">加载中…</string>
+
+    <string name="class_a">甲</string>
+    <string name="class_b">乙</string>
+    <string name="class_c">丙</string>
+    <string name="class_d">丁</string>
+    <string name="class_one">一</string>
+    <string name="class_two">二</string>
+    <string name="class_three">三</string>
+    <string name="class_four">四</string>
+
+
+    <!-- Settings -->
+    <string name="settings">设置</string>
+    <string name="shift_type">倒班类型</string>
+    <string name="shift_type_tips">选择倒班类型</string>
+    <string name="shift_type_three">三班倒</string>
+    <string name="shift_type_two">两班倒</string>
+
+    <string name="name_type">班组名称类型</string>
+    <string name="name_type_tips">选择班组名称类型</string>
+    <string name="name_type_abcd">甲-乙-丙-丁组</string>
+    <string name="name_type_number">一-二-三-四班</string>
+
+    <string name="sort_method">排序方式</string>
+    <string name="sort_method_tips">选择每一天的班次排序方式</string>
+    <string name="sort_method_time">按上班时间</string>
+    <string name="sort_method_name">按班组名称</string>
+
+    <string name="night_method">晚班计算方式</string>
+    <string name="night_method_tips">选择晚班计算方式，仅针对三班倒，对统计信息也生效</string>
+    <string name="night_method_tomorrow">按第二天凌晨</string>
+    <string name="night_method_today">按当天上班时间</string>
+
+    <string name="show_holiday">显示休息的班组</string>
+    <string name="show_holiday_tips">在日程中显示休息的班组，可能会显示不下</string>
+
+    <string name="show_scheme_bg">显示日程背景</string>
+    <string name="show_scheme_bg_tips">显示每个日程的背景，会让字更小一点</string>
+
+
+    <string name="other">其他</string>
+    <string name="shift_time_chart">倒班时间表</string>
+
+
+    <!-- About -->
+    <string name="about">关于</string>
+    <string name="about_app">本应用为倒班人群而开发，方便查看每个班组每天的排班\n\n理论适配整个德兴铜矿的排班时间</string>
+    <string name="changelog">更新日志</string>
+    <string name="changelog_v1_6">优化排班计算方法</string>
+    <string name="changelog_v1_5">增加倒班时间表</string>
+    <string name="changelog_v1_4">优化时间排序方式</string>
+    <string name="changelog_v1_3">增加统计信息|高亮法定节假日</string>
+    <string name="changelog_v1_2">增加两班倒|增加班组名称类型选择|增加显示休息的班组</string>
+    <string name="changelog_v1_1">增加晚班计算方式选择</string>
+    <string name="changelog_v1_0">正式发布</string>
+    <string name="feedback">反馈</string>
+    <string name="feedback_tips">如使用过程中出现问题或有任何建议可以向开发者反馈</string>
+    <string name="share">分享</string>
+    <string name="share_tips">喜欢本应用不妨分享给你的朋友吧</string>
+    <string name="donate">打赏</string>
+    <string name="donate_tips">如果觉得本应用做的不错可以打赏开发者，金额随意</string>
+    <string name="alipay_open_failed">支付宝打开失败</string>
+    <string name="share_app">分享本应用</string>
+    <string name="failed">失败</string>
+    <string name="open_source_license">开源许可</string>
+
+    <string name="my_other_apps">开发者的其他应用</string>
+    <string name="jigsaw">机台计时拼图</string>
+    <string name="zhijian_weather">至简天气</string>
+    <string name="zhijian_toolbox">至简工具箱</string>
+    <string name="zhijian_flashlight">至简手电筒</string>
+
+</resources>
