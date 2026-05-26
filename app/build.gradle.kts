@@ -55,7 +55,7 @@ android {
             if (this is com.android.build.gradle.internal.api.ApkVariantOutputImpl) {
                 outputFileName = when (buildType.name) {
                     "release" -> "倒班日历${defaultConfig.versionName}.apk"
-                    else -> "倒班日历debug${buildType.name}${defaultConfig.versionName}.apk"
+                    else -> "倒班日历${buildType.name}${defaultConfig.versionName}.apk"
                 }
             }
         }
